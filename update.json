@@ -1,0 +1,21 @@
+{
+  "name": "tigr-log",
+  "description": "Create and format application logging records.",
+  "latest": "v0.1.5",
+  "versions": {
+    "v0.1.5": {
+      "dependencies": {},
+      "url": "https://github.com/conkiubebong/tigr-log/releases/download/v0.1.5/tigr-log-v0.1.5.zip",
+      "sha256": "4cbaae73908d50fc414cc000212a94b29090eaf8210d6bbfec5df0e4d6f7c806",
+      "date": "2026-12-11"
+    }
+  },
+  "imports": [
+    "tigr_log",
+    "pylog"
+  ],
+  "verified_targets": [
+    "windows-x64",
+    "linux-x64"
+  ]
+}
