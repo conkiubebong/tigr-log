@@ -1,8 +1,24 @@
 # Module map
 
+## Capabilities
+
+Install `tigr-log` with `daomai install tigr-log`. Import `tigr_log` for the core interface or `pylog` for compatibility exports including level constants. Uses the built-in `time` module for optional timestamps. Release verification covers Windows x64 and Linux x64.
+
+| Task | Public API | Source |
+| --- | --- | --- |
+| Configure named loggers and inherit thresholds through dotted names | `get_logger`, `basic_config`, `Logger.set_level`, `Logger.get_effective_level` | `tigr_log/logging/pylog.tg` |
+| Check severity and write enabled log messages to stdout | `Logger.is_enabled_for`, `Logger.info`, `Logger.warning`, `Logger.error` | `tigr_log/logging/pylog.tg` |
+| Format a record for display with an optional runtime clock prefix | `Formatter.format`, `pylog.level_name` | `tigr_log/logging/pylog.tg` |
+
+Loggers with the same name share threshold configuration within the process. The logger's built-in output is standard output.
+
+The package entry `tigr_log/__init__.tg` and the compatibility entry `tigr_log/exports/pylog.tg` import `tigr_log/logging/pylog.tg`.
+
+See the [consumer example](README.md#import).
+
 Public API and dependency map for **tigr-log**, checked against `tigr_log/logging/pylog.tg`.
 
-- Distribution/import identifiers: `pylog`
+- Distribution/import identifiers: `tigr-log`, `tigr_log`, `pylog`
 
 ## Source ownership
 
